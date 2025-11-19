@@ -1,0 +1,17 @@
+{
+  "name": "bca-backend-prototype",
+  "version": "1.0.0",
+  "description": "Backend prototype pour l'application bancaire mobile BCA - Simulation d'intégration avec système Tomcat existant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["banking", "bca", "prototype"],
+  "author": "Groupe 6 - SEG 4505",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
